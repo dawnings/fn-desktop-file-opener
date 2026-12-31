@@ -1,0 +1,79 @@
+{
+  ".url": {
+    "fn-desktop-open.video": {
+      "title": "在桌面播放",
+      "icon": "images/icon_{0}.png",
+      "type": "iframe",
+      "gatewayPrefix": "/app/fn-desktop-open",
+      "gatewaySocket": "app.sock",
+      "url": "/app/fn-desktop-open/",
+      "fileTypes": [
+        "mp4",
+        "mkv",
+        "mov",
+        "avi",
+        "ts",
+        "m2ts",
+        "webm",
+        "iso",
+        "m4v",
+        "mts",
+        "mpg",
+        "mpeg",
+        "vob",
+        "flv",
+        "wmv",
+        "mxf",
+        "3gp",
+        "ogv",
+        "asf"
+      ],
+      "noDisplay": true,
+      "microApp": true,
+      "allUsers": true,
+      "width": 460,
+      "height": 270
+    },
+    "fn-desktop-open.audio": {
+      "title": "在桌面播放音乐",
+      "icon": "images/icon_{0}.png",
+      "type": "iframe",
+      "gatewayPrefix": "/app/fn-desktop-open",
+      "gatewaySocket": "app.sock",
+      "url": "/app/fn-desktop-open/",
+      "fileTypes": [
+        "mp3",
+        "flac",
+        "aac",
+        "m4a",
+        "wav",
+        "ogg",
+        "opus"
+      ],
+      "noDisplay": true,
+      "microApp": true,
+      "allUsers": true,
+      "width": 460,
+      "height": 270
+    },
+    "fn-desktop-open.image": {
+      "title": "在桌面显示",
+      "icon": "images/icon_{0}.png",
+      "type": "iframe",
+      "gatewayPrefix": "/app/fn-desktop-open",
+      "gatewaySocket": "app.sock",
+      "url": "/app/fn-desktop-open/",
+      "fileTypes": [
+        "png",
+        "jpg",
+        "jpeg",
+        "webp"
+      ],
+      "noDisplay": true,
+      "microApp": true,
+      "allUsers": true,
+      "width": 460,
+      "height": 270
+    }
+  }
+}

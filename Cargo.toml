@@ -1,0 +1,15 @@
+[package]
+name = "fn-desktop-open"
+version = "0.6.0"
+edition = "2024"
+
+[dependencies]
+rustix={version="1",features=["net"]}
+tokio = {version="1",features=["full"]}
+serde = {version="1",features=["derive"]}
+serde_json = "1"
+libc = "0.2"
+axum = "0.8"
+
+[profile.release]
+strip = true

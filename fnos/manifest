@@ -1,0 +1,12 @@
+appname=fn-desktop-open
+version=0.6.0-1
+display_name=肥牛文件管理器
+desc=从文件管理器将选中的视频、音频和图片交给肥牛桌面。
+platform=x86
+source=thirdparty
+maintainer=fn-desktop community
+desktop_uidir=ui
+ctl_stop=true
+checkport=false
+install_dep_apps=fn-desktop
+disable_authorization_path=false
